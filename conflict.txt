@@ -1,0 +1,80 @@
+online valence 42 (0.67, 0.5, 2)
+  clear conflict       n=  5785 (9.1%), clips=12, observers=62, RMSE own/shared/donor=0.60577/0.61553/0.65183, gains=+1.59%/+7.07%, beats shared on 8/12 clips
+  other high conflict  n= 15314 (24.1%), clips=12, observers=62, RMSE own/shared/donor=0.71871/0.70330/0.73971, gains=-2.19%/+2.84%, beats shared on 3/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.53438/0.53167/0.54875, gains=-0.51%/+2.62%, beats shared on 4/12 clips
+online valence 7 (0.67, 0.5, 2)
+  clear conflict       n=  5450 (8.6%), clips=12, observers=62, RMSE own/shared/donor=0.59210/0.60433/0.63855, gains=+2.02%/+7.28%, beats shared on 8/12 clips
+  other high conflict  n= 15606 (24.5%), clips=12, observers=62, RMSE own/shared/donor=0.70692/0.69807/0.73249, gains=-1.27%/+3.49%, beats shared on 5/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.52904/0.52783/0.54385, gains=-0.23%/+2.72%, beats shared on 7/12 clips
+online valence 123 (0.67, 0.5, 2)
+  clear conflict       n=  5984 (9.4%), clips=12, observers=62, RMSE own/shared/donor=0.63029/0.63127/0.66389, gains=+0.15%/+5.06%, beats shared on 9/12 clips
+  other high conflict  n= 15085 (23.7%), clips=12, observers=62, RMSE own/shared/donor=0.72386/0.70720/0.74191, gains=-2.36%/+2.43%, beats shared on 7/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.54142/0.53692/0.55282, gains=-0.84%/+2.06%, beats shared on 6/12 clips
+online valence 42 (0.75, 0.4, 1.5)
+  clear conflict       n=  2473 (3.9%), clips=12, observers=59, RMSE own/shared/donor=0.62230/0.63837/0.67923, gains=+2.52%/+8.38%, beats shared on 8/12 clips
+  other high conflict  n= 13512 (21.2%), clips=12, observers=62, RMSE own/shared/donor=0.76768/0.75209/0.79434, gains=-2.07%/+3.36%, beats shared on 3/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.53438/0.53167/0.54875, gains=-0.51%/+2.62%, beats shared on 4/12 clips
+online valence 42 (0.6, 0.6, 3)
+  clear conflict       n=  9962 (15.6%), clips=12, observers=62, RMSE own/shared/donor=0.60516/0.61000/0.64239, gains=+0.79%/+5.80%, beats shared on 7/12 clips
+  other high conflict  n= 15591 (24.5%), clips=11, observers=62, RMSE own/shared/donor=0.68277/0.66760/0.70018, gains=-2.27%/+2.49%, beats shared on 1/11 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.53438/0.53167/0.54875, gains=-0.51%/+2.62%, beats shared on 4/12 clips
+online arousal 42 (0.67, 0.5, 2)
+  clear conflict       n=  5963 (9.4%), clips=12, observers=62, RMSE own/shared/donor=0.54806/0.56536/0.60396, gains=+3.06%/+9.25%, beats shared on 8/12 clips
+  other high conflict  n= 15127 (23.8%), clips=12, observers=62, RMSE own/shared/donor=0.55295/0.57836/0.61792, gains=+4.39%/+10.51%, beats shared on 10/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.45470/0.46632/0.48496, gains=+2.49%/+6.24%, beats shared on 12/12 clips
+online arousal 7 (0.67, 0.5, 2)
+  clear conflict       n=  5603 (8.8%), clips=12, observers=62, RMSE own/shared/donor=0.53859/0.56448/0.60233, gains=+4.59%/+10.58%, beats shared on 9/12 clips
+  other high conflict  n= 15898 (25.0%), clips=12, observers=62, RMSE own/shared/donor=0.54775/0.57408/0.61291, gains=+4.59%/+10.63%, beats shared on 10/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.45188/0.46486/0.48323, gains=+2.79%/+6.49%, beats shared on 12/12 clips
+online arousal 123 (0.67, 0.5, 2)
+  clear conflict       n=  5999 (9.4%), clips=12, observers=62, RMSE own/shared/donor=0.53021/0.55163/0.59136, gains=+3.88%/+10.34%, beats shared on 9/12 clips
+  other high conflict  n= 15078 (23.7%), clips=12, observers=62, RMSE own/shared/donor=0.54601/0.56623/0.60740, gains=+3.57%/+10.11%, beats shared on 10/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.44876/0.45876/0.47781, gains=+2.18%/+6.08%, beats shared on 11/12 clips
+online arousal 42 (0.75, 0.4, 1.5)
+  clear conflict       n=  2981 (4.7%), clips=12, observers=62, RMSE own/shared/donor=0.57695/0.58993/0.63304, gains=+2.20%/+8.86%, beats shared on 10/12 clips
+  other high conflict  n= 12983 (20.4%), clips=12, observers=62, RMSE own/shared/donor=0.58198/0.61249/0.65909, gains=+4.98%/+11.70%, beats shared on 10/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.45470/0.46632/0.48496, gains=+2.49%/+6.24%, beats shared on 12/12 clips
+online arousal 42 (0.6, 0.6, 3)
+  clear conflict       n=  9614 (15.1%), clips=12, observers=62, RMSE own/shared/donor=0.53119/0.54851/0.58293, gains=+3.16%/+8.88%, beats shared on 8/12 clips
+  other high conflict  n= 15898 (25.0%), clips=12, observers=62, RMSE own/shared/donor=0.53239/0.55397/0.58948, gains=+3.90%/+9.68%, beats shared on 9/12 clips
+  all                  n= 63674 (100.0%), clips=12, observers=62, RMSE own/shared/donor=0.45470/0.46632/0.48496, gains=+2.49%/+6.24%, beats shared on 12/12 clips
+lab valence 42 (0.67, 0.5, 2)
+  clear conflict       n=  3938 (7.4%), clips=12, observers=52, RMSE own/shared/donor=0.32514/0.33777/0.35612, gains=+3.74%/+8.70%, beats shared on 9/12 clips
+  other high conflict  n= 13757 (25.8%), clips=12, observers=52, RMSE own/shared/donor=0.40196/0.40808/0.42799, gains=+1.50%/+6.08%, beats shared on 9/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.32418/0.32732/0.33614, gains=+0.96%/+3.56%, beats shared on 9/12 clips
+lab valence 7 (0.67, 0.5, 2)
+  clear conflict       n=  3878 (7.3%), clips=12, observers=52, RMSE own/shared/donor=0.33257/0.33613/0.35572, gains=+1.06%/+6.51%, beats shared on 8/12 clips
+  other high conflict  n= 13675 (25.6%), clips=12, observers=52, RMSE own/shared/donor=0.41142/0.40705/0.42816, gains=-1.07%/+3.91%, beats shared on 5/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.32669/0.32586/0.33518, gains=-0.26%/+2.53%, beats shared on 7/12 clips
+lab valence 123 (0.67, 0.5, 2)
+  clear conflict       n=  3773 (7.1%), clips=12, observers=52, RMSE own/shared/donor=0.34138/0.34716/0.36627, gains=+1.66%/+6.80%, beats shared on 7/12 clips
+  other high conflict  n= 13923 (26.1%), clips=12, observers=52, RMSE own/shared/donor=0.40643/0.40835/0.42923, gains=+0.47%/+5.31%, beats shared on 6/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.32816/0.32927/0.33856, gains=+0.34%/+3.07%, beats shared on 6/12 clips
+lab valence 42 (0.75, 0.4, 1.5)
+  clear conflict       n=  1500 (2.8%), clips=12, observers=52, RMSE own/shared/donor=0.34537/0.35627/0.37817, gains=+3.06%/+8.67%, beats shared on 7/12 clips
+  other high conflict  n= 11856 (22.2%), clips=12, observers=52, RMSE own/shared/donor=0.40978/0.41838/0.44147, gains=+2.06%/+7.18%, beats shared on 9/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.32418/0.32732/0.33614, gains=+0.96%/+3.56%, beats shared on 9/12 clips
+lab valence 42 (0.6, 0.6, 3)
+  clear conflict       n=  7816 (14.6%), clips=12, observers=52, RMSE own/shared/donor=0.32655/0.33699/0.35298, gains=+3.10%/+7.49%, beats shared on 10/12 clips
+  other high conflict  n= 13627 (25.5%), clips=12, observers=52, RMSE own/shared/donor=0.39926/0.40375/0.42189, gains=+1.11%/+5.36%, beats shared on 9/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.32418/0.32732/0.33614, gains=+0.96%/+3.56%, beats shared on 9/12 clips
+lab arousal 42 (0.67, 0.5, 2)
+  clear conflict       n=  4073 (7.6%), clips=12, observers=52, RMSE own/shared/donor=0.38691/0.38369/0.40298, gains=-0.84%/+3.99%, beats shared on 3/12 clips
+  other high conflict  n= 13434 (25.2%), clips=12, observers=52, RMSE own/shared/donor=0.41360/0.41719/0.43887, gains=+0.86%/+5.76%, beats shared on 6/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.34982/0.35058/0.35991, gains=+0.22%/+2.80%, beats shared on 5/12 clips
+lab arousal 7 (0.67, 0.5, 2)
+  clear conflict       n=  4002 (7.5%), clips=12, observers=52, RMSE own/shared/donor=0.38594/0.38086/0.40070, gains=-1.34%/+3.68%, beats shared on 5/12 clips
+  other high conflict  n= 13782 (25.8%), clips=12, observers=52, RMSE own/shared/donor=0.41788/0.41600/0.43956, gains=-0.45%/+4.93%, beats shared on 5/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.35015/0.34935/0.35953, gains=-0.23%/+2.61%, beats shared on 4/12 clips
+lab arousal 123 (0.67, 0.5, 2)
+  clear conflict       n=  4282 (8.0%), clips=12, observers=52, RMSE own/shared/donor=0.38442/0.38480/0.40415, gains=+0.10%/+4.88%, beats shared on 7/12 clips
+  other high conflict  n= 13387 (25.1%), clips=12, observers=52, RMSE own/shared/donor=0.41508/0.42016/0.44253, gains=+1.21%/+6.20%, beats shared on 7/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.35021/0.35173/0.36148, gains=+0.43%/+3.12%, beats shared on 8/12 clips
+lab arousal 42 (0.75, 0.4, 1.5)
+  clear conflict       n=  1862 (3.5%), clips=11, observers=51, RMSE own/shared/donor=0.40694/0.39994/0.42239, gains=-1.75%/+3.66%, beats shared on 4/11 clips
+  other high conflict  n= 11493 (21.5%), clips=12, observers=52, RMSE own/shared/donor=0.42977/0.43403/0.45880, gains=+0.98%/+6.33%, beats shared on 6/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.34982/0.35058/0.35991, gains=+0.22%/+2.80%, beats shared on 5/12 clips
+lab arousal 42 (0.6, 0.6, 3)
+  clear conflict       n=  7213 (13.5%), clips=12, observers=52, RMSE own/shared/donor=0.37893/0.37971/0.39709, gains=+0.21%/+4.57%, beats shared on 5/12 clips
+  other high conflict  n= 14093 (26.4%), clips=12, observers=52, RMSE own/shared/donor=0.40694/0.40925/0.42850, gains=+0.56%/+5.03%, beats shared on 6/12 clips
+  all                  n= 53404 (100.0%), clips=12, observers=52, RMSE own/shared/donor=0.34982/0.35058/0.35991, gains=+0.22%/+2.80%, beats shared on 5/12 clips

@@ -1,0 +1,44 @@
+online valence, observers=62, clips=12
+  Equal            mean clip-observer RMSE=0.44196
+  Shared fixed     mean clip-observer RMSE=0.43616
+  Personal fixed   mean clip-observer RMSE=0.43663
+  Swapped fixed    mean clip-observer RMSE=0.45306
+  Shared dynamic   mean clip-observer RMSE=0.43567
+  Personal dynamic mean clip-observer RMSE=0.43618
+  Personal slope   mean clip-observer RMSE=0.43615
+  Personal fixed gains on 4/12 clips and 29/62 observers
+  Disjoint six-clip personal weight Spearman rho=0.270
+  Median context weight by half: 0.320, 0.440
+online arousal, observers=62, clips=12
+  Equal            mean clip-observer RMSE=0.40365
+  Shared fixed     mean clip-observer RMSE=0.40308
+  Personal fixed   mean clip-observer RMSE=0.39351
+  Swapped fixed    mean clip-observer RMSE=0.41642
+  Shared dynamic   mean clip-observer RMSE=0.40306
+  Personal dynamic mean clip-observer RMSE=0.39351
+  Personal slope   mean clip-observer RMSE=0.39340
+  Personal fixed gains on 12/12 clips and 31/62 observers
+  Disjoint six-clip personal weight Spearman rho=0.490
+  Median context weight by half: 0.473, 0.361
+lab valence, observers=52, clips=12
+  Equal            mean clip-observer RMSE=0.29892
+  Shared fixed     mean clip-observer RMSE=0.29599
+  Personal fixed   mean clip-observer RMSE=0.29252
+  Swapped fixed    mean clip-observer RMSE=0.30275
+  Shared dynamic   mean clip-observer RMSE=0.29412
+  Personal dynamic mean clip-observer RMSE=0.29075
+  Personal slope   mean clip-observer RMSE=0.29061
+  Personal fixed gains on 10/12 clips and 29/52 observers
+  Disjoint six-clip personal weight Spearman rho=0.537
+  Median context weight by half: 0.397, 0.415
+lab arousal, observers=52, clips=12
+  Equal            mean clip-observer RMSE=0.31591
+  Shared fixed     mean clip-observer RMSE=0.31483
+  Personal fixed   mean clip-observer RMSE=0.31455
+  Swapped fixed    mean clip-observer RMSE=0.32464
+  Shared dynamic   mean clip-observer RMSE=0.31475
+  Personal dynamic mean clip-observer RMSE=0.31444
+  Personal slope   mean clip-observer RMSE=0.31453
+  Personal fixed gains on 5/12 clips and 26/52 observers
+  Disjoint six-clip personal weight Spearman rho=0.471
+  Median context weight by half: 0.504, 0.413
