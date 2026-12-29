@@ -1,0 +1,36 @@
+online valence, observers=62, clips=12
+  Shared weight            RMSE=0.52952 (reference)
+  Personal weight          RMSE=0.52952, gain=-0.0% [-2.4, +2.3], better on 7/12 clips
+  Others' ratings only     RMSE=0.50088, gain=+5.4% [-1.5, +11.3], better on 7/12 clips
+  Shared blend             RMSE=0.47190, gain=+10.9% [+7.0, +14.3], better on 11/12 clips
+  Personal blend           RMSE=0.46195, gain=+12.8% [+8.5, +17.0], better on 12/12 clips
+    over shared blend      RMSE=0.46195, gain=+2.1% [-0.7, +5.4], better on 10/12 clips
+  Original     own vs donor=+2.49%, same-weight control=+0.54% [-0.21, +1.46], p=0.002
+  Weight only  own vs donor=+0.28%, same-weight control=+0.06% [-0.58, +0.74], p=0.250
+online arousal, observers=62, clips=12
+  Shared weight            RMSE=0.46188 (reference)
+  Personal weight          RMSE=0.44849, gain=+2.9% [+0.7, +5.8], better on 12/12 clips
+  Others' ratings only     RMSE=0.44327, gain=+4.0% [-3.4, +11.1], better on 9/12 clips
+  Shared blend             RMSE=0.41796, gain=+9.5% [+5.5, +13.4], better on 12/12 clips
+  Personal blend           RMSE=0.40609, gain=+12.1% [+7.5, +16.7], better on 12/12 clips
+    over shared blend      RMSE=0.40609, gain=+2.8% [+0.9, +4.7], better on 12/12 clips
+  Original     own vs donor=+6.28%, same-weight control=+0.96% [+0.28, +1.77], p=0.002
+  Weight only  own vs donor=+1.46%, same-weight control=-0.07% [-0.75, +0.59], p=0.002
+lab valence, observers=52, clips=12
+  Shared weight            RMSE=0.32621 (reference)
+  Personal weight          RMSE=0.32378, gain=+0.7% [-0.7, +2.4], better on 8/12 clips
+  Others' ratings only     RMSE=0.32394, gain=+0.7% [-6.6, +7.0], better on 6/12 clips
+  Shared blend             RMSE=0.29647, gain=+9.1% [+5.8, +12.1], better on 12/12 clips
+  Personal blend           RMSE=0.28819, gain=+11.7% [+8.7, +15.0], better on 12/12 clips
+    over shared blend      RMSE=0.28819, gain=+2.8% [+1.1, +4.8], better on 11/12 clips
+  Original     own vs donor=+3.13%, same-weight control=+0.46% [-0.16, +1.17], p=0.002
+  Weight only  own vs donor=+0.53%, same-weight control=+0.16% [-0.27, +0.70], p=0.092
+lab arousal, observers=52, clips=12
+  Shared weight            RMSE=0.34997 (reference)
+  Personal weight          RMSE=0.34812, gain=+0.5% [-0.8, +2.0], better on 7/12 clips
+  Others' ratings only     RMSE=0.33431, gain=+4.5% [-2.4, +10.5], better on 8/12 clips
+  Shared blend             RMSE=0.31541, gain=+9.9% [+6.2, +13.3], better on 12/12 clips
+  Personal blend           RMSE=0.31285, gain=+10.6% [+6.9, +14.1], better on 12/12 clips
+    over shared blend      RMSE=0.31285, gain=+0.8% [-0.3, +1.8], better on 11/12 clips
+  Original     own vs donor=+2.86%, same-weight control=+0.70% [-0.12, +1.55], p=0.002
+  Weight only  own vs donor=+0.39%, same-weight control=+0.00% [-0.58, +0.56], p=0.106
