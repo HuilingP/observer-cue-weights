@@ -20,13 +20,11 @@ Compare with [conflict.txt](conflict.txt) and [pilot.txt](pilot.txt). Only aggre
 
 ### With uv
 
-[uv](https://docs.astral.sh/uv/) can do the same setup. It downloads Python 3.9 if it is missing, and there is no environment to activate.
+[uv](https://docs.astral.sh/uv/) sets everything up on the first run, including Python 3.9 if it is missing.
 
 ```sh
-uv venv --python 3.9
-uv pip install -r requirements.txt
-uv run python observer_cue_conflict.py data/online data/lab
-uv run python observer_cue_pilot.py data/online data/lab
+uv run observer_cue_conflict.py data/online data/lab
+uv run observer_cue_pilot.py data/online data/lab
 ```
 
 ## Reading the output
