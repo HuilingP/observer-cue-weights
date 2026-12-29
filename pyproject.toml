@@ -1,0 +1,14 @@
+[project]
+name = "observer-cue-weights"
+version = "0.1.0"
+description = "An exploratory reanalysis of how viewers combine character and context in emotion judgments"
+readme = "README.md"
+requires-python = "==3.9.*"
+dependencies = [
+    "numpy==2.0.2",
+    "pandas==2.3.3",
+    "scipy==1.13.1",
+]
+
+[tool.uv]
+package = false
