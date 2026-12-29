@@ -18,6 +18,17 @@ python observer_cue_pilot.py data/online data/lab
 
 Compare with [conflict.txt](conflict.txt) and [pilot.txt](pilot.txt). Only aggregate results are included.
 
+### With uv
+
+[uv](https://docs.astral.sh/uv/) can do the same setup. It downloads Python 3.9 if it is missing, and there is no environment to activate.
+
+```sh
+uv venv --python 3.9
+uv pip install -r requirements.txt
+uv run python observer_cue_conflict.py data/online data/lab
+uv run python observer_cue_pilot.py data/online data/lab
+```
+
 ## Reading the output
 
 - Keep every 30th row. Each fold holds out four whole clips. Seed 42 with thresholds (0.67, 0.5, 2) is the main comparison. Four further runs vary split or thresholds on the same clips.
