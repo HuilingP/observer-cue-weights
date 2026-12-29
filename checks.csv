@@ -1,0 +1,29 @@
+cohort,dimension,analysis,name,gain,low,high,p
+online,valence,prediction,Personal weight,-0.0001,-2.4407,2.2704,
+online,valence,prediction,Others' ratings only,5.4093,-1.4990,11.2649,
+online,valence,prediction,Shared blend,10.8810,7.0009,14.2868,
+online,valence,prediction,Personal blend,12.7615,8.4748,16.9727,
+online,valence,prediction,over shared blend,2.1102,-0.6759,5.4433,
+online,valence,control,Original,2.4910,-0.2112,1.4649,0.0020
+online,valence,control,Weight only,0.2799,-0.5765,0.7406,0.2495
+online,arousal,prediction,Personal weight,2.8981,0.7330,5.7649,
+online,arousal,prediction,Others' ratings only,4.0279,-3.4375,11.0950,
+online,arousal,prediction,Shared blend,9.5092,5.5053,13.3660,
+online,arousal,prediction,Personal blend,12.0783,7.5364,16.7457,
+online,arousal,prediction,over shared blend,2.8391,0.9041,4.7448,
+online,arousal,control,Original,6.2759,0.2776,1.7740,0.0020
+online,arousal,control,Weight only,1.4562,-0.7461,0.5939,0.0020
+lab,valence,prediction,Personal weight,0.7460,-0.6755,2.4216,
+lab,valence,prediction,Others' ratings only,0.6974,-6.6308,6.9730,
+lab,valence,prediction,Shared blend,9.1191,5.8073,12.1135,
+lab,valence,prediction,Personal blend,11.6569,8.6701,14.9809,
+lab,valence,prediction,over shared blend,2.7925,1.0975,4.7722,
+lab,valence,control,Original,3.1280,-0.1609,1.1712,0.0020
+lab,valence,control,Weight only,0.5297,-0.2740,0.7037,0.0918
+lab,arousal,prediction,Personal weight,0.5275,-0.8028,2.0258,
+lab,arousal,prediction,Others' ratings only,4.4743,-2.4282,10.4599,
+lab,arousal,prediction,Shared blend,9.8744,6.1715,13.2720,
+lab,arousal,prediction,Personal blend,10.6061,6.8848,14.1142,
+lab,arousal,prediction,over shared blend,0.8119,-0.3394,1.8320,
+lab,arousal,control,Original,2.8617,-0.1188,1.5548,0.0020
+lab,arousal,control,Weight only,0.3892,-0.5801,0.5640,0.1058
